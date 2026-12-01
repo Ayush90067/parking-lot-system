@@ -26,7 +26,7 @@ public class VehicleService {
     public Vehicle registerVehicle(VehicleRequestDTO request) {
 
         // 1. Check for duplicate vehicle registration
-        if (vehicleRepository.existsByVehicleNumber(
+        if ( vehicleRepository.existsByVehicleNumber(
                 request.getVehicleNumber())) {
 
             throw new VehicleAlreadyExistsException(
